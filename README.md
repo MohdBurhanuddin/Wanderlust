@@ -147,7 +147,7 @@ WanderLust/
 ## How the data works
 
 ```
-wanderlust_mock_data.xlsx
+backend/data/wanderlust_mock_data.xlsx
         │  python backend/scripts/import_xlsx.py
         ▼
 backend/data/mock-data.json ──► backend/data/catalog.js ──► hotel / flight API endpoints
@@ -187,16 +187,16 @@ shapes**, so the React pages work unchanged.
 
 ### Updating the mock data
 
-1. Edit `wanderlust_mock_data.xlsx` (keep the sheet names and column headers).
+1. Edit `backend/data/wanderlust_mock_data.xlsx` (keep the sheet names and column headers).
 2. Rebuild the JSON and reseed:
 
 ```bash
 cd backend
-python scripts/import_xlsx.py "path/to/wanderlust_mock_data.xlsx"
+python scripts/import_xlsx.py
 npm run seed
 ```
 
-(Without a path, the script looks for the file on the current user's Desktop.)
+(You can also pass another file: `python scripts/import_xlsx.py "path/to/file.xlsx"`.)
 
 ---
 

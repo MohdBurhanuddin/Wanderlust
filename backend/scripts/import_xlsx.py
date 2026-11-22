@@ -2,7 +2,7 @@
 Converts wanderlust_mock_data.xlsx into backend/data/mock-data.json.
 
 Usage (from the backend folder):
-    python scripts/import_xlsx.py "C:/Users/Burhan/Desktop/wanderlust_mock_data.xlsx"
+    python scripts/import_xlsx.py            (uses data/wanderlust_mock_data.xlsx)
 
 What it does:
   * reads every data sheet (Users, Agents, Hotels, Flights, Packages, Reservations, Agent_Bookings)
@@ -19,7 +19,7 @@ import openpyxl
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, "..", "data", "mock-data.json")
-DEFAULT_XLSX = os.path.join(os.path.expanduser("~"), "Desktop", "wanderlust_mock_data.xlsx")
+DEFAULT_XLSX = os.path.join(HERE, "..", "data", "wanderlust_mock_data.xlsx")
 
 # 5th character of the sheet ids is a letter tag (u/a/p/r/h); make it valid hex
 ID_TAG = {"u": "b", "a": "a", "p": "c", "r": "d", "h": "e"}
