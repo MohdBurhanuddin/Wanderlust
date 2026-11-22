@@ -525,32 +525,32 @@ const PreferencesForm = ({ onSubmit }) => {
                   {
                     name: "Dubai",
                     country: "United Arab Emirates",
-                    img: "/placeholder.svg?height=100&width=100",
+                    img: "https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=300&h=300&q=80",
                   },
                   {
                     name: "New York City",
                     country: "United States",
-                    img: "/placeholder.svg?height=100&width=100",
+                    img: "https://images.unsplash.com/photo-1496442226666-8d4d0e62e6e9?auto=format&fit=crop&w=300&h=300&q=80",
                   },
                   {
                     name: "Cancun",
                     country: "Mexico",
-                    img: "/placeholder.svg?height=100&width=100",
+                    img: "https://images.unsplash.com/photo-1510097467424-192d713fd8b2?auto=format&fit=crop&w=300&h=300&q=80",
                   },
                   {
                     name: "Bali",
                     country: "Indonesia",
-                    img: "/placeholder.svg?height=100&width=100",
+                    img: "https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=300&h=300&q=80",
                   },
                   {
                     name: "Rome",
                     country: "Italy",
-                    img: "/placeholder.svg?height=100&width=100",
+                    img: "https://images.unsplash.com/photo-1552832230-c0197dd311b5?auto=format&fit=crop&w=300&h=300&q=80",
                   },
                   {
                     name: "Istanbul",
                     country: "Türkiye",
-                    img: "/placeholder.svg?height=100&width=100",
+                    img: "https://images.unsplash.com/photo-1524231757912-21f4fe3a7200?auto=format&fit=crop&w=300&h=300&q=80",
                   },
                 ].map((city) => (
                   <button

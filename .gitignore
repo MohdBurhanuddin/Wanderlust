@@ -1,18 +1,41 @@
-# dependencies
+# ---------------------------------------------------------------
+# Dependencies
+# ---------------------------------------------------------------
 node_modules/
+**/node_modules/
 
-# environment / secrets
+# ---------------------------------------------------------------
+# Environment files / secrets (any folder, any variant)
+# Only the *.example templates are committed.
+# ---------------------------------------------------------------
 .env
+**/.env
 .env.*
+**/.env.*
+*.env
 !.env.example
+!**/.env.example
+!*.env.example
 
-# build output
+# ---------------------------------------------------------------
+# Build output & caches
+# ---------------------------------------------------------------
 frontend/build/
+**/build/
+coverage/
+.cache/
+__pycache__/
+*.pyc
 
-# local state
+# ---------------------------------------------------------------
+# Local state / logs / OS files
+# ---------------------------------------------------------------
 backend/.seeded
 *.log
 npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
 .DS_Store
 Thumbs.db
-__pycache__/
+.vscode/
+.idea/
