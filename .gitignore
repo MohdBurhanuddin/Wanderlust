@@ -1,0 +1,18 @@
+# dependencies
+node_modules/
+
+# environment / secrets
+.env
+.env.*
+!.env.example
+
+# build output
+frontend/build/
+
+# local state
+backend/.seeded
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+__pycache__/

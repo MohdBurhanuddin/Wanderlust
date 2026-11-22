@@ -1,0 +1,3222 @@
+{
+  "generatedFrom": "wanderlust_mock_data.xlsx",
+  "generatedAt": "2026-11-22 21:31",
+  "users": [
+    {
+      "_id": "6740b0000000000000000001",
+      "username": "aria_bennett",
+      "email": "aria.bennett@example.com",
+      "role": "user",
+      "createdAt": "2026-10-03",
+      "userPreferences": {
+        "destination": "Paris",
+        "departureLocation": "New York",
+        "startDate": "2026-12-10",
+        "endDate": "2026-12-18",
+        "budget": 4200,
+        "interests": [
+          "Museums",
+          "Art",
+          "Cafes",
+          "Architecture"
+        ],
+        "foodPreferences": [
+          "French",
+          "Vegetarian"
+        ],
+        "travelStyle": "luxury",
+        "pace": 2,
+        "adults": 2,
+        "kids": 0
+      },
+      "packages": [
+        {
+          "hotelId": "htl_101",
+          "id": "enc_htl_101_27539733",
+          "itineraryId": "itn_2001",
+          "token": "tok_sky_9001",
+          "totalCost": 3180,
+          "createdAt": "2026-11-02"
+        },
+        {
+          "hotelId": "htl_102",
+          "id": "enc_htl_102_27539733",
+          "itineraryId": "itn_2001",
+          "token": "tok_sky_9001",
+          "totalCost": 2460,
+          "createdAt": "2026-11-03"
+        }
+      ],
+      "hotelPreferences": [
+        {
+          "hotelId": "htl_101",
+          "id": "enc_htl_101_27539733"
+        },
+        {
+          "hotelId": "htl_102",
+          "id": "enc_htl_102_27539733"
+        }
+      ],
+      "flightPreferences": [
+        {
+          "token": "tok_sky_9001",
+          "itineraryId": "itn_2001",
+          "price": 780
+        }
+      ],
+      "reservations": [
+        {
+          "type": "hotel",
+          "itemId": "enc_htl_101_27539733",
+          "date": "2026-12-10",
+          "isBookmarked": true,
+          "isBooked": true
+        },
+        {
+          "type": "flight",
+          "itemId": "itn_2001",
+          "date": "2026-12-10",
+          "isBookmarked": true,
+          "isBooked": true
+        }
+      ],
+      "userReservation": {
+        "userHiredAgents": [
+          {
+            "agentId": "6740a0000000000000000001",
+            "startDate": "2026-12-10",
+            "endDate": "2026-12-18",
+            "status": "active",
+            "hiredAt": "2026-11-05"
+          }
+        ],
+        "userHireRequests": [],
+        "userCancelledRequest": []
+      }
+    },
+    {
+      "_id": "6740b0000000000000000002",
+      "username": "liam_oconnor",
+      "email": "liam.oconnor@example.com",
+      "role": "user",
+      "createdAt": "2026-10-05",
+      "userPreferences": {
+        "destination": "Tokyo",
+        "departureLocation": "London",
+        "startDate": "2027-01-15",
+        "endDate": "2027-01-25",
+        "budget": 3500,
+        "interests": [
+          "Technology",
+          "Anime",
+          "Street Food",
+          "Temples"
+        ],
+        "foodPreferences": [
+          "Japanese",
+          "Halal"
+        ],
+        "travelStyle": "standard",
+        "pace": 4,
+        "adults": 1,
+        "kids": 0
+      },
+      "packages": [
+        {
+          "hotelId": "htl_108",
+          "id": "enc_htl_108_27539481",
+          "itineraryId": "itn_2002",
+          "token": "tok_sky_9002",
+          "totalCost": 2600,
+          "createdAt": "2026-11-04"
+        }
+      ],
+      "hotelPreferences": [
+        {
+          "hotelId": "htl_108",
+          "id": "enc_htl_108_27539481"
+        }
+      ],
+      "flightPreferences": [
+        {
+          "token": "tok_sky_9002",
+          "itineraryId": "itn_2002",
+          "price": 1050
+        }
+      ],
+      "reservations": [
+        {
+          "type": "hotel",
+          "itemId": "enc_htl_107_27539481",
+          "date": "2027-01-15",
+          "isBookmarked": true,
+          "isBooked": false
+        },
+        {
+          "type": "hotel",
+          "itemId": "enc_htl_108_27539481",
+          "date": "2027-01-15",
+          "isBookmarked": false,
+          "isBooked": true
+        }
+      ],
+      "userReservation": {
+        "userHiredAgents": [
+          {
+            "agentId": "6740a0000000000000000002",
+            "startDate": "2027-01-15",
+            "endDate": "2027-01-25",
+            "status": "active",
+            "hiredAt": "2026-11-08"
+          }
+        ],
+        "userHireRequests": [],
+        "userCancelledRequest": []
+      }
+    },
+    {
+      "_id": "6740b0000000000000000003",
+      "username": "sophia_martinez",
+      "email": "sophia.m@example.com",
+      "role": "user",
+      "createdAt": "2026-10-07",
+      "userPreferences": {
+        "destination": "Cancun",
+        "departureLocation": "Madrid",
+        "startDate": "2026-12-20",
+        "endDate": "2026-12-28",
+        "budget": 5500,
+        "interests": [
+          "Beaches",
+          "Snorkeling",
+          "Nightlife",
+          "Resorts"
+        ],
+        "foodPreferences": [
+          "Mexican",
+          "Seafood"
+        ],
+        "travelStyle": "luxury",
+        "pace": 2,
+        "adults": 2,
+        "kids": 2
+      },
+      "packages": [
+        {
+          "hotelId": "htl_112",
+          "id": "enc_htl_112_27546211",
+          "itineraryId": "itn_2003",
+          "token": "tok_sky_9003",
+          "totalCost": 5110,
+          "createdAt": "2026-11-05"
+        }
+      ],
+      "hotelPreferences": [
+        {
+          "hotelId": "htl_112",
+          "id": "enc_htl_112_27546211"
+        }
+      ],
+      "flightPreferences": [
+        {
+          "token": "tok_sky_9003",
+          "itineraryId": "itn_2003",
+          "price": 1890
+        }
+      ],
+      "reservations": [
+        {
+          "type": "hotel",
+          "itemId": "enc_htl_112_27546211",
+          "date": "2026-12-20",
+          "isBookmarked": true,
+          "isBooked": true
+        },
+        {
+          "type": "flight",
+          "itemId": "itn_2003",
+          "date": "2026-12-20",
+          "isBookmarked": false,
+          "isBooked": true
+        }
+      ],
+      "userReservation": {
+        "userHiredAgents": [
+          {
+            "agentId": "6740a0000000000000000003",
+            "startDate": "2026-12-20",
+            "endDate": "2026-12-28",
+            "status": "active",
+            "hiredAt": "2026-11-10"
+          }
+        ],
+        "userHireRequests": [],
+        "userCancelledRequest": []
+      }
+    },
+    {
+      "_id": "6740b0000000000000000004",
+      "username": "noah_keller",
+      "email": "noah.keller@example.com",
+      "role": "user",
+      "createdAt": "2026-10-09",
+      "userPreferences": {
+        "destination": "Berlin",
+        "departureLocation": "Toronto",
+        "startDate": "2027-02-05",
+        "endDate": "2027-02-12",
+        "budget": 1800,
+        "interests": [
+          "History",
+          "Nightlife",
+          "Museums",
+          "Cycling"
+        ],
+        "foodPreferences": [
+          "German",
+          "Vegan"
+        ],
+        "travelStyle": "budget",
+        "pace": 4,
+        "adults": 1,
+        "kids": 0
+      },
+      "packages": [
+        {
+          "hotelId": "htl_111",
+          "id": "enc_htl_111_27539604",
+          "itineraryId": "itn_2004",
+          "token": "tok_sky_9004",
+          "totalCost": 1305,
+          "createdAt": "2026-11-06"
+        }
+      ],
+      "hotelPreferences": [
+        {
+          "hotelId": "htl_111",
+          "id": "enc_htl_111_27539604"
+        }
+      ],
+      "flightPreferences": [
+        {
+          "token": "tok_sky_9004",
+          "itineraryId": "itn_2004",
+          "price": 640
+        }
+      ],
+      "reservations": [
+        {
+          "type": "hotel",
+          "itemId": "enc_htl_111_27539604",
+          "date": "2027-02-05",
+          "isBookmarked": true,
+          "isBooked": false
+        }
+      ],
+      "userReservation": {
+        "userHiredAgents": [],
+        "userHireRequests": [
+          {
+            "agentId": "6740a0000000000000000005",
+            "startDate": "2027-02-05",
+            "endDate": "2027-02-12",
+            "status": "pending"
+          }
+        ],
+        "userCancelledRequest": []
+      }
+    },
+    {
+      "_id": "6740b0000000000000000005",
+      "username": "zara_ahmed",
+      "email": "zara.ahmed@example.com",
+      "role": "user",
+      "createdAt": "2026-10-11",
+      "userPreferences": {
+        "destination": "Istanbul",
+        "departureLocation": "Karachi",
+        "startDate": "2026-12-05",
+        "endDate": "2026-12-12",
+        "budget": 2400,
+        "interests": [
+          "Cultural Tours",
+          "Bazaars",
+          "Cuisine",
+          "Mosques"
+        ],
+        "foodPreferences": [
+          "Halal",
+          "Mediterranean"
+        ],
+        "travelStyle": "standard",
+        "pace": 3,
+        "adults": 2,
+        "kids": 1
+      },
+      "packages": [
+        {
+          "hotelId": "htl_115",
+          "id": "enc_htl_115_27542903",
+          "itineraryId": "itn_2005",
+          "token": "tok_sky_9005",
+          "totalCost": 2080,
+          "createdAt": "2026-11-07"
+        }
+      ],
+      "hotelPreferences": [
+        {
+          "hotelId": "htl_115",
+          "id": "enc_htl_115_27542903"
+        }
+      ],
+      "flightPreferences": [
+        {
+          "token": "tok_sky_9005",
+          "itineraryId": "itn_2005",
+          "price": 520
+        }
+      ],
+      "reservations": [
+        {
+          "type": "hotel",
+          "itemId": "enc_htl_115_27542903",
+          "date": "2026-12-05",
+          "isBookmarked": true,
+          "isBooked": true
+        }
+      ],
+      "userReservation": {
+        "userHiredAgents": [
+          {
+            "agentId": "6740a0000000000000000008",
+            "startDate": "2026-12-05",
+            "endDate": "2026-12-12",
+            "status": "active",
+            "hiredAt": "2026-11-02"
+          }
+        ],
+        "userHireRequests": [],
+        "userCancelledRequest": []
+      }
+    },
+    {
+      "_id": "6740b0000000000000000006",
+      "username": "ethan_brooks",
+      "email": "ethan.brooks@example.com",
+      "role": "user",
+      "createdAt": "2026-10-13",
+      "userPreferences": {
+        "destination": "Bali",
+        "departureLocation": "Sydney",
+        "startDate": "2027-03-01",
+        "endDate": "2027-03-10",
+        "budget": 3100,
+        "interests": [
+          "Surfing",
+          "Eco Tourism",
+          "Yoga",
+          "Waterfalls"
+        ],
+        "foodPreferences": [
+          "Organic",
+          "Gluten-Free"
+        ],
+        "travelStyle": "standard",
+        "pace": 2,
+        "adults": 2,
+        "kids": 0
+      },
+      "packages": [
+        {
+          "hotelId": "htl_113",
+          "id": "enc_htl_113_27545092",
+          "itineraryId": "itn_2006",
+          "token": "tok_sky_9006",
+          "totalCost": 2810,
+          "createdAt": "2026-11-08"
+        }
+      ],
+      "hotelPreferences": [
+        {
+          "hotelId": "htl_113",
+          "id": "enc_htl_113_27545092"
+        }
+      ],
+      "flightPreferences": [
+        {
+          "token": "tok_sky_9006",
+          "itineraryId": "itn_2006",
+          "price": 490
+        }
+      ],
+      "reservations": [
+        {
+          "type": "hotel",
+          "itemId": "enc_htl_113_27545092",
+          "date": "2027-03-01",
+          "isBookmarked": true,
+          "isBooked": false
+        }
+      ],
+      "userReservation": {
+        "userHiredAgents": [],
+        "userHireRequests": [
+          {
+            "agentId": "6740a000000000000000000a",
+            "startDate": "2027-03-01",
+            "endDate": "2027-03-10",
+            "status": "pending"
+          }
+        ],
+        "userCancelledRequest": []
+      }
+    },
+    {
+      "_id": "6740b0000000000000000007",
+      "username": "maya_patel",
+      "email": "maya.patel@example.com",
+      "role": "user",
+      "createdAt": "2026-10-15",
+      "userPreferences": {
+        "destination": "Rome",
+        "departureLocation": "Chicago",
+        "startDate": "2027-04-10",
+        "endDate": "2027-04-19",
+        "budget": 4800,
+        "interests": [
+          "History",
+          "Culinary",
+          "Wine Tours",
+          "Landmarks"
+        ],
+        "foodPreferences": [
+          "Vegetarian",
+          "Italian"
+        ],
+        "travelStyle": "luxury",
+        "pace": 3,
+        "adults": 2,
+        "kids": 0
+      },
+      "packages": [
+        {
+          "hotelId": "htl_114",
+          "id": "enc_htl_114_27546118",
+          "itineraryId": "itn_2007",
+          "token": "tok_sky_9007",
+          "totalCost": 3325,
+          "createdAt": "2026-11-09"
+        }
+      ],
+      "hotelPreferences": [
+        {
+          "hotelId": "htl_114",
+          "id": "enc_htl_114_27546118"
+        }
+      ],
+      "flightPreferences": [
+        {
+          "token": "tok_sky_9007",
+          "itineraryId": "itn_2007",
+          "price": 1120
+        }
+      ],
+      "reservations": [
+        {
+          "type": "hotel",
+          "itemId": "enc_htl_114_27546118",
+          "date": "2027-04-10",
+          "isBookmarked": true,
+          "isBooked": true
+        }
+      ],
+      "userReservation": {
+        "userHiredAgents": [
+          {
+            "agentId": "6740a0000000000000000007",
+            "startDate": "2027-04-10",
+            "endDate": "2027-04-19",
+            "status": "active",
+            "hiredAt": "2026-11-12"
+          }
+        ],
+        "userHireRequests": [],
+        "userCancelledRequest": []
+      }
+    },
+    {
+      "_id": "6740b0000000000000000008",
+      "username": "lucas_silva",
+      "email": "lucas.silva@example.com",
+      "role": "user",
+      "createdAt": "2026-10-17",
+      "userPreferences": {
+        "destination": "Lisbon",
+        "departureLocation": "Sao Paulo",
+        "startDate": "2027-01-08",
+        "endDate": "2027-01-15",
+        "budget": 2200,
+        "interests": [
+          "City Breaks",
+          "Beaches",
+          "Music",
+          "Tram Tours"
+        ],
+        "foodPreferences": [
+          "Seafood",
+          "Local Cuisine"
+        ],
+        "travelStyle": "budget",
+        "pace": 3,
+        "adults": 2,
+        "kids": 0
+      },
+      "reservations": [
+        {
+          "type": "flight",
+          "itemId": "itn_2008",
+          "date": "2027-01-08",
+          "isBookmarked": true,
+          "isBooked": false
+        }
+      ]
+    },
+    {
+      "_id": "6740b0000000000000000009",
+      "username": "chloe_dubois",
+      "email": "chloe.dubois@example.com",
+      "role": "user",
+      "createdAt": "2026-10-19",
+      "userPreferences": {
+        "destination": "Maldives",
+        "departureLocation": "Paris",
+        "startDate": "2027-02-14",
+        "endDate": "2027-02-21",
+        "budget": 7500,
+        "interests": [
+          "Honeymoon",
+          "Diving",
+          "Spa",
+          "Overwater Villas"
+        ],
+        "foodPreferences": [
+          "Fine Dining",
+          "Seafood"
+        ],
+        "travelStyle": "luxury",
+        "pace": 1,
+        "adults": 2,
+        "kids": 0
+      },
+      "packages": [
+        {
+          "hotelId": "htl_116",
+          "id": "enc_htl_116_27544880",
+          "itineraryId": "itn_2009",
+          "token": "tok_sky_9009",
+          "totalCost": 7450,
+          "createdAt": "2026-11-10"
+        }
+      ],
+      "hotelPreferences": [
+        {
+          "hotelId": "htl_116",
+          "id": "enc_htl_116_27544880"
+        }
+      ],
+      "flightPreferences": [
+        {
+          "token": "tok_sky_9009",
+          "itineraryId": "itn_2009",
+          "price": 2450
+        }
+      ],
+      "reservations": [
+        {
+          "type": "hotel",
+          "itemId": "enc_htl_116_27544880",
+          "date": "2027-02-14",
+          "isBookmarked": true,
+          "isBooked": true
+        }
+      ],
+      "userReservation": {
+        "userHiredAgents": [
+          {
+            "agentId": "6740a0000000000000000006",
+            "startDate": "2027-02-14",
+            "endDate": "2027-02-21",
+            "status": "active",
+            "hiredAt": "2026-11-14"
+          }
+        ],
+        "userHireRequests": [],
+        "userCancelledRequest": []
+      }
+    },
+    {
+      "_id": "6740b000000000000000000a",
+      "username": "daniel_kim",
+      "email": "daniel.kim@example.com",
+      "role": "user",
+      "createdAt": "2026-10-21",
+      "userPreferences": {
+        "destination": "Seoul",
+        "departureLocation": "Los Angeles",
+        "startDate": "2027-03-18",
+        "endDate": "2027-03-27",
+        "budget": 3600,
+        "interests": [
+          "Shopping",
+          "K-Culture",
+          "Hiking",
+          "Street Food"
+        ],
+        "foodPreferences": [
+          "Korean",
+          "BBQ"
+        ],
+        "travelStyle": "standard",
+        "pace": 4,
+        "adults": 3,
+        "kids": 1
+      },
+      "reservations": [
+        {
+          "type": "flight",
+          "itemId": "itn_2010",
+          "date": "2027-03-18",
+          "isBookmarked": true,
+          "isBooked": true
+        }
+      ]
+    },
+    {
+      "_id": "6740b000000000000000000b",
+      "username": "amina_hassan",
+      "email": "amina.hassan@example.com",
+      "role": "user",
+      "createdAt": "2026-10-23",
+      "userPreferences": {
+        "destination": "Dubai",
+        "departureLocation": "Cairo",
+        "startDate": "2026-12-26",
+        "endDate": "2027-01-02",
+        "budget": 5200,
+        "interests": [
+          "Luxury Shopping",
+          "Desert Safari",
+          "Theme Parks"
+        ],
+        "foodPreferences": [
+          "Halal",
+          "Arabic"
+        ],
+        "travelStyle": "luxury",
+        "pace": 3,
+        "adults": 2,
+        "kids": 2
+      },
+      "packages": [
+        {
+          "hotelId": "htl_109",
+          "id": "enc_htl_109_27540851",
+          "itineraryId": "itn_2011",
+          "token": "tok_sky_9011",
+          "totalCost": 3490,
+          "createdAt": "2026-11-11"
+        }
+      ],
+      "hotelPreferences": [
+        {
+          "hotelId": "htl_109",
+          "id": "enc_htl_109_27540851"
+        }
+      ],
+      "flightPreferences": [
+        {
+          "token": "tok_sky_9011",
+          "itineraryId": "itn_2011",
+          "price": 410
+        }
+      ],
+      "reservations": [
+        {
+          "type": "hotel",
+          "itemId": "enc_htl_109_27540851",
+          "date": "2026-12-26",
+          "isBookmarked": false,
+          "isBooked": true
+        }
+      ],
+      "userReservation": {
+        "userHiredAgents": [
+          {
+            "agentId": "6740a0000000000000000004",
+            "startDate": "2026-12-26",
+            "endDate": "2027-01-02",
+            "status": "active",
+            "hiredAt": "2026-11-15"
+          }
+        ],
+        "userHireRequests": [],
+        "userCancelledRequest": []
+      }
+    },
+    {
+      "_id": "6740b000000000000000000c",
+      "username": "oliver_wright",
+      "email": "oliver.wright@example.com",
+      "role": "user",
+      "createdAt": "2026-10-25",
+      "userPreferences": {
+        "destination": "Reykjavik",
+        "departureLocation": "Manchester",
+        "startDate": "2027-02-20",
+        "endDate": "2027-02-27",
+        "budget": 3900,
+        "interests": [
+          "Northern Lights",
+          "Glaciers",
+          "Hot Springs"
+        ],
+        "foodPreferences": [
+          "Nordic",
+          "Pescatarian"
+        ],
+        "travelStyle": "standard",
+        "pace": 3,
+        "adults": 2,
+        "kids": 0
+      },
+      "userReservation": {
+        "userHiredAgents": [],
+        "userHireRequests": [
+          {
+            "agentId": "6740a000000000000000000c",
+            "startDate": "2027-02-20",
+            "endDate": "2027-02-27",
+            "status": "pending"
+          }
+        ],
+        "userCancelledRequest": []
+      }
+    },
+    {
+      "_id": "6740b000000000000000000d",
+      "username": "elena_rossi",
+      "email": "elena.rossi@example.com",
+      "role": "user",
+      "createdAt": "2026-10-27",
+      "userPreferences": {
+        "destination": "Barcelona",
+        "departureLocation": "Milan",
+        "startDate": "2027-05-02",
+        "endDate": "2027-05-08",
+        "budget": 1600,
+        "interests": [
+          "Architecture",
+          "Tapas",
+          "Beaches",
+          "Football"
+        ],
+        "foodPreferences": [
+          "Mediterranean",
+          "Tapas"
+        ],
+        "travelStyle": "budget",
+        "pace": 4,
+        "adults": 2,
+        "kids": 0
+      },
+      "reservations": [
+        {
+          "type": "flight",
+          "itemId": "itn_2013",
+          "date": "2027-05-02",
+          "isBookmarked": true,
+          "isBooked": false
+        }
+      ]
+    },
+    {
+      "_id": "6740b000000000000000000e",
+      "username": "james_wilson",
+      "email": "james.wilson@example.com",
+      "role": "user",
+      "createdAt": "2026-10-29",
+      "userPreferences": {
+        "destination": "New York",
+        "departureLocation": "Boston",
+        "startDate": "2026-12-15",
+        "endDate": "2026-12-20",
+        "budget": 2900,
+        "interests": [
+          "Broadway",
+          "Museums",
+          "Dining",
+          "Central Park"
+        ],
+        "foodPreferences": [
+          "Steakhouse",
+          "American"
+        ],
+        "travelStyle": "standard",
+        "pace": 5,
+        "adults": 2,
+        "kids": 0
+      },
+      "packages": [
+        {
+          "hotelId": "htl_106",
+          "id": "enc_htl_106_27537542",
+          "itineraryId": "itn_2014",
+          "token": "tok_sky_9014",
+          "totalCost": 1010,
+          "createdAt": "2026-11-12"
+        }
+      ],
+      "hotelPreferences": [
+        {
+          "hotelId": "htl_106",
+          "id": "enc_htl_106_27537542"
+        }
+      ],
+      "flightPreferences": [
+        {
+          "token": "tok_sky_9014",
+          "itineraryId": "itn_2014",
+          "price": 185
+        }
+      ],
+      "reservations": [
+        {
+          "type": "hotel",
+          "itemId": "enc_htl_105_27537542",
+          "date": "2026-12-15",
+          "isBookmarked": true,
+          "isBooked": false
+        }
+      ],
+      "userReservation": {
+        "userHiredAgents": [],
+        "userHireRequests": [],
+        "userCancelledRequest": [
+          {
+            "agentId": "6740a0000000000000000009",
+            "startDate": "2026-12-15",
+            "endDate": "2026-12-20",
+            "cancelledAt": "2026-11-16",
+            "status": "rejected"
+          }
+        ]
+      }
+    },
+    {
+      "_id": "6740b000000000000000000f",
+      "username": "fatima_khan",
+      "email": "fatima.khan@example.com",
+      "role": "user",
+      "createdAt": "2026-10-31",
+      "userPreferences": {
+        "destination": "London",
+        "departureLocation": "Lahore",
+        "startDate": "2027-04-01",
+        "endDate": "2027-04-11",
+        "budget": 4500,
+        "interests": [
+          "Sightseeing",
+          "Theatre",
+          "Shopping",
+          "Parks"
+        ],
+        "foodPreferences": [
+          "Halal",
+          "South Asian"
+        ],
+        "travelStyle": "standard",
+        "pace": 3,
+        "adults": 2,
+        "kids": 2
+      },
+      "packages": [
+        {
+          "hotelId": "htl_104",
+          "id": "enc_htl_104_27544008",
+          "itineraryId": "itn_2002",
+          "token": "tok_sky_9002",
+          "totalCost": 2400,
+          "createdAt": "2026-11-13"
+        }
+      ],
+      "hotelPreferences": [
+        {
+          "hotelId": "htl_104",
+          "id": "enc_htl_104_27544008"
+        }
+      ],
+      "flightPreferences": [
+        {
+          "token": "tok_sky_9002",
+          "itineraryId": "itn_2002",
+          "price": 1050
+        }
+      ]
+    },
+    {
+      "_id": "6740b0000000000000000010",
+      "username": "henrik_lind",
+      "email": "henrik.lind@example.com",
+      "role": "user",
+      "createdAt": "2026-11-02",
+      "userPreferences": {
+        "destination": "Costa Rica",
+        "departureLocation": "Stockholm",
+        "startDate": "2027-01-22",
+        "endDate": "2027-02-02",
+        "budget": 4100,
+        "interests": [
+          "Rainforest",
+          "Wildlife",
+          "Zip-lining",
+          "Eco Lodges"
+        ],
+        "foodPreferences": [
+          "Vegetarian",
+          "Tropical"
+        ],
+        "travelStyle": "standard",
+        "pace": 3,
+        "adults": 2,
+        "kids": 1
+      }
+    },
+    {
+      "_id": "6740b0000000000000000011",
+      "username": "isabella_cruz",
+      "email": "isabella.cruz@example.com",
+      "role": "user",
+      "createdAt": "2026-11-04",
+      "userPreferences": {
+        "destination": "Kyoto",
+        "departureLocation": "Mexico City",
+        "startDate": "2027-03-25",
+        "endDate": "2027-04-04",
+        "budget": 4600,
+        "interests": [
+          "Cherry Blossoms",
+          "Tea Ceremony",
+          "Shrines"
+        ],
+        "foodPreferences": [
+          "Japanese",
+          "Vegan"
+        ],
+        "travelStyle": "luxury",
+        "pace": 2,
+        "adults": 2,
+        "kids": 0
+      }
+    },
+    {
+      "_id": "6740b0000000000000000012",
+      "username": "david_chen",
+      "email": "david.chen@example.com",
+      "role": "user",
+      "createdAt": "2026-11-06",
+      "userPreferences": {
+        "destination": "Singapore",
+        "departureLocation": "Vancouver",
+        "startDate": "2027-02-01",
+        "endDate": "2027-02-08",
+        "budget": 3400,
+        "interests": [
+          "Gardens",
+          "Hawker Food",
+          "Marina Bay",
+          "Sentosa"
+        ],
+        "foodPreferences": [
+          "Asian Fusion",
+          "Dim Sum"
+        ],
+        "travelStyle": "standard",
+        "pace": 4,
+        "adults": 2,
+        "kids": 1
+      }
+    },
+    {
+      "_id": "6740b0000000000000000013",
+      "username": "nadia_petrova",
+      "email": "nadia.petrova@example.com",
+      "role": "user",
+      "createdAt": "2026-11-08",
+      "userPreferences": {
+        "destination": "Athens",
+        "departureLocation": "Warsaw",
+        "startDate": "2027-05-12",
+        "endDate": "2027-05-19",
+        "budget": 2100,
+        "interests": [
+          "Ancient Ruins",
+          "Island Hopping",
+          "Sailing"
+        ],
+        "foodPreferences": [
+          "Greek",
+          "Mediterranean"
+        ],
+        "travelStyle": "budget",
+        "pace": 3,
+        "adults": 2,
+        "kids": 0
+      }
+    },
+    {
+      "_id": "6740b0000000000000000014",
+      "username": "samuel_adeyemi",
+      "email": "samuel.a@example.com",
+      "role": "user",
+      "createdAt": "2026-11-10",
+      "userPreferences": {
+        "destination": "Cape Town",
+        "departureLocation": "Lagos",
+        "startDate": "2027-03-10",
+        "endDate": "2027-03-18",
+        "budget": 3800,
+        "interests": [
+          "Safari",
+          "Table Mountain",
+          "Vineyards",
+          "Coastline"
+        ],
+        "foodPreferences": [
+          "Grill",
+          "Halal"
+        ],
+        "travelStyle": "luxury",
+        "pace": 3,
+        "adults": 2,
+        "kids": 0
+      },
+      "userReservation": {
+        "userHiredAgents": [],
+        "userHireRequests": [],
+        "userCancelledRequest": [
+          {
+            "agentId": "6740a000000000000000000b",
+            "startDate": "2027-03-10",
+            "endDate": "2027-03-18",
+            "cancelledAt": "2026-11-18",
+            "status": "rejected"
+          }
+        ]
+      }
+    }
+  ],
+  "agents": [
+    {
+      "_id": "6740a0000000000000000001",
+      "username": "claire_voyage",
+      "email": "claire@wanderlust-agents.com",
+      "role": "agent",
+      "phone": "+33-1-4268-5501",
+      "experienceYears": 8,
+      "languagesSpoken": [
+        "French",
+        "English",
+        "Italian"
+      ],
+      "specialties": [
+        "Luxury Travel",
+        "Honeymoons",
+        "Cultural Tours"
+      ],
+      "bio": "Paris-based boutique travel designer crafting bespoke European itineraries, private museum tours, and romantic escapes.",
+      "price": {
+        "amount": 180,
+        "currency": "USD",
+        "description": "per day"
+      },
+      "location": {
+        "country": "France",
+        "state": "Ile-de-France",
+        "city": "Paris"
+      },
+      "rating": 4.9,
+      "reviewCount": 64,
+      "availability": true,
+      "createdAt": "2026-08-18",
+      "agentReservation": {
+        "agentHireRequests": [],
+        "agentHiredUsers": [
+          {
+            "userId": "6740b0000000000000000001",
+            "startDate": "2026-12-10",
+            "endDate": "2026-12-18",
+            "status": "active",
+            "hiredAt": "2026-11-05"
+          }
+        ],
+        "agentCancelledRequest": []
+      }
+    },
+    {
+      "_id": "6740a0000000000000000002",
+      "username": "kenji_routes",
+      "email": "kenji@wanderlust-agents.com",
+      "role": "agent",
+      "phone": "+81-3-5555-0192",
+      "experienceYears": 10,
+      "languagesSpoken": [
+        "Japanese",
+        "English",
+        "Chinese"
+      ],
+      "specialties": [
+        "Cultural Tours",
+        "City Breaks",
+        "Family Vacations"
+      ],
+      "bio": "Tokyo local specialist with a decade of experience designing seamless rail passes, ryokan stays, and culinary adventures.",
+      "price": {
+        "amount": 150,
+        "currency": "USD",
+        "description": "per day"
+      },
+      "location": {
+        "country": "Japan",
+        "state": "Kanto",
+        "city": "Tokyo"
+      },
+      "rating": 4.8,
+      "reviewCount": 82,
+      "availability": true,
+      "createdAt": "2026-08-21",
+      "agentReservation": {
+        "agentHireRequests": [],
+        "agentHiredUsers": [
+          {
+            "userId": "6740b0000000000000000002",
+            "startDate": "2027-01-15",
+            "endDate": "2027-01-25",
+            "status": "active",
+            "hiredAt": "2026-11-08"
+          }
+        ],
+        "agentCancelledRequest": []
+      }
+    },
+    {
+      "_id": "6740a0000000000000000003",
+      "username": "mateo_explore",
+      "email": "mateo@wanderlust-agents.com",
+      "role": "agent",
+      "phone": "+34-91-555-0144",
+      "experienceYears": 6,
+      "languagesSpoken": [
+        "Spanish",
+        "English",
+        "Portuguese"
+      ],
+      "specialties": [
+        "Beach Vacations",
+        "Adventure Travel",
+        "Budget Travel"
+      ],
+      "bio": "Passionate Iberian and Latin American travel planner specializing in coastal getaways, eco-trails, and value-packed trips.",
+      "price": {
+        "amount": 95,
+        "currency": "USD",
+        "description": "per day"
+      },
+      "location": {
+        "country": "Spain",
+        "state": "Madrid",
+        "city": "Madrid"
+      },
+      "rating": 4.7,
+      "reviewCount": 45,
+      "availability": true,
+      "createdAt": "2026-08-24",
+      "agentReservation": {
+        "agentHireRequests": [],
+        "agentHiredUsers": [
+          {
+            "userId": "6740b0000000000000000003",
+            "startDate": "2026-12-20",
+            "endDate": "2026-12-28",
+            "status": "active",
+            "hiredAt": "2026-11-10"
+          }
+        ],
+        "agentCancelledRequest": []
+      }
+    },
+    {
+      "_id": "6740a0000000000000000004",
+      "username": "layla_horizons",
+      "email": "layla@wanderlust-agents.com",
+      "role": "agent",
+      "phone": "+971-4-555-0188",
+      "experienceYears": 9,
+      "languagesSpoken": [
+        "Arabic",
+        "English",
+        "French"
+      ],
+      "specialties": [
+        "Luxury Travel",
+        "Family Vacations",
+        "City Breaks"
+      ],
+      "bio": "Middle East and Mediterranean luxury concierge offering VIP airport transfers, desert safaris, and five-star family resorts.",
+      "price": {
+        "amount": 210,
+        "currency": "USD",
+        "description": "per day"
+      },
+      "location": {
+        "country": "UAE",
+        "state": "Dubai",
+        "city": "Dubai"
+      },
+      "rating": 4.9,
+      "reviewCount": 91,
+      "availability": true,
+      "createdAt": "2026-08-27",
+      "agentReservation": {
+        "agentHireRequests": [],
+        "agentHiredUsers": [
+          {
+            "userId": "6740b000000000000000000b",
+            "startDate": "2026-12-26",
+            "endDate": "2027-01-02",
+            "status": "active",
+            "hiredAt": "2026-11-15"
+          }
+        ],
+        "agentCancelledRequest": []
+      }
+    },
+    {
+      "_id": "6740a0000000000000000005",
+      "username": "lukas_alpine",
+      "email": "lukas@wanderlust-agents.com",
+      "role": "agent",
+      "phone": "+49-30-555-0173",
+      "experienceYears": 5,
+      "languagesSpoken": [
+        "German",
+        "English",
+        "Russian"
+      ],
+      "specialties": [
+        "Adventure Travel",
+        "Eco Tourism",
+        "Budget Travel"
+      ],
+      "bio": "Central European outdoor guide focused on sustainable rail journeys, alpine trekking, and affordable urban cultural routes.",
+      "price": {
+        "amount": 85,
+        "currency": "USD",
+        "description": "per day"
+      },
+      "location": {
+        "country": "Germany",
+        "state": "Berlin",
+        "city": "Berlin"
+      },
+      "rating": 4.6,
+      "reviewCount": 33,
+      "availability": true,
+      "createdAt": "2026-08-30",
+      "agentReservation": {
+        "agentHireRequests": [
+          {
+            "userId": "6740b0000000000000000004",
+            "startDate": "2027-02-05",
+            "endDate": "2027-02-12",
+            "status": "pending"
+          }
+        ],
+        "agentHiredUsers": [],
+        "agentCancelledRequest": []
+      }
+    },
+    {
+      "_id": "6740a0000000000000000006",
+      "username": "sophie_coastal",
+      "email": "sophie.c@wanderlust-agents.com",
+      "role": "agent",
+      "phone": "+44-20-7946-0123",
+      "experienceYears": 12,
+      "languagesSpoken": [
+        "English",
+        "French",
+        "Spanish"
+      ],
+      "specialties": [
+        "Cruises",
+        "Luxury Travel",
+        "Honeymoons"
+      ],
+      "bio": "Veteran London cruise and island specialist curating Mediterranean yacht charters, Maldives villas, and stress-free honeymoons.",
+      "price": {
+        "amount": 225,
+        "currency": "USD",
+        "description": "per day"
+      },
+      "location": {
+        "country": "United Kingdom",
+        "state": "England",
+        "city": "London"
+      },
+      "rating": 5,
+      "reviewCount": 118,
+      "availability": true,
+      "createdAt": "2026-09-02",
+      "agentReservation": {
+        "agentHireRequests": [],
+        "agentHiredUsers": [
+          {
+            "userId": "6740b0000000000000000009",
+            "startDate": "2027-02-14",
+            "endDate": "2027-02-21",
+            "status": "active",
+            "hiredAt": "2026-11-14"
+          }
+        ],
+        "agentCancelledRequest": []
+      }
+    },
+    {
+      "_id": "6740a0000000000000000007",
+      "username": "marco_heritage",
+      "email": "marco@wanderlust-agents.com",
+      "role": "agent",
+      "phone": "+39-06-555-0165",
+      "experienceYears": 7,
+      "languagesSpoken": [
+        "Italian",
+        "English",
+        "German"
+      ],
+      "specialties": [
+        "Cultural Tours",
+        "Honeymoons",
+        "Family Vacations"
+      ],
+      "bio": "Roman art historian turned travel advisor creating private Vatican tours, Tuscan vineyard stays, and family cooking classes.",
+      "price": {
+        "amount": 140,
+        "currency": "USD",
+        "description": "per day"
+      },
+      "location": {
+        "country": "Italy",
+        "state": "Lazio",
+        "city": "Rome"
+      },
+      "rating": 4.8,
+      "reviewCount": 57,
+      "availability": true,
+      "createdAt": "2026-09-05",
+      "agentReservation": {
+        "agentHireRequests": [],
+        "agentHiredUsers": [
+          {
+            "userId": "6740b0000000000000000007",
+            "startDate": "2027-04-10",
+            "endDate": "2027-04-19",
+            "status": "active",
+            "hiredAt": "2026-11-12"
+          }
+        ],
+        "agentCancelledRequest": []
+      }
+    },
+    {
+      "_id": "6740a0000000000000000008",
+      "username": "tariq_silkroad",
+      "email": "tariq@wanderlust-agents.com",
+      "role": "agent",
+      "phone": "+90-212-555-0119",
+      "experienceYears": 11,
+      "languagesSpoken": [
+        "Arabic",
+        "English",
+        "Russian"
+      ],
+      "specialties": [
+        "Cultural Tours",
+        "Budget Travel",
+        "Family Vacations"
+      ],
+      "bio": "Istanbul-based Eurasian travel expert connecting travelers with historic Silk Road cities, Cappadocia balloons, and halal tours.",
+      "price": {
+        "amount": 110,
+        "currency": "USD",
+        "description": "per day"
+      },
+      "location": {
+        "country": "Turkey",
+        "state": "Istanbul",
+        "city": "Istanbul"
+      },
+      "rating": 4.7,
+      "reviewCount": 74,
+      "availability": true,
+      "createdAt": "2026-09-08",
+      "agentReservation": {
+        "agentHireRequests": [],
+        "agentHiredUsers": [
+          {
+            "userId": "6740b0000000000000000005",
+            "startDate": "2026-12-05",
+            "endDate": "2026-12-12",
+            "status": "active",
+            "hiredAt": "2026-11-02"
+          }
+        ],
+        "agentCancelledRequest": []
+      }
+    },
+    {
+      "_id": "6740a0000000000000000009",
+      "username": "hannah_wild",
+      "email": "hannah@wanderlust-agents.com",
+      "role": "agent",
+      "phone": "+1-212-555-0156",
+      "experienceYears": 4,
+      "languagesSpoken": [
+        "English",
+        "Spanish"
+      ],
+      "specialties": [
+        "Eco Tourism",
+        "Adventure Travel",
+        "Beach Vacations"
+      ],
+      "bio": "Americas adventure specialist organizing Costa Rica rainforest expeditions, national park road trips, and Caribbean retreats.",
+      "price": {
+        "amount": 120,
+        "currency": "USD",
+        "description": "per day"
+      },
+      "location": {
+        "country": "United States",
+        "state": "New York",
+        "city": "New York"
+      },
+      "rating": 4.5,
+      "reviewCount": 29,
+      "availability": true,
+      "createdAt": "2026-09-11",
+      "agentReservation": {
+        "agentHireRequests": [],
+        "agentHiredUsers": [],
+        "agentCancelledRequest": [
+          {
+            "userId": "6740b000000000000000000e",
+            "startDate": "2026-12-15",
+            "endDate": "2026-12-20",
+            "cancelledAt": "2026-11-16",
+            "status": "rejected"
+          }
+        ]
+      }
+    },
+    {
+      "_id": "6740a000000000000000000a",
+      "username": "mei_pacific",
+      "email": "mei@wanderlust-agents.com",
+      "role": "agent",
+      "phone": "+65-6555-0134",
+      "experienceYears": 8,
+      "languagesSpoken": [
+        "Chinese",
+        "English",
+        "Japanese"
+      ],
+      "specialties": [
+        "City Breaks",
+        "Family Vacations",
+        "Luxury Travel"
+      ],
+      "bio": "Singapore-based Asia-Pacific planner crafting multi-stop itineraries across Southeast Asia with kid-friendly attractions.",
+      "price": {
+        "amount": 160,
+        "currency": "USD",
+        "description": "per day"
+      },
+      "location": {
+        "country": "Singapore",
+        "state": "Central",
+        "city": "Singapore"
+      },
+      "rating": 4.8,
+      "reviewCount": 61,
+      "availability": true,
+      "createdAt": "2026-09-14",
+      "agentReservation": {
+        "agentHireRequests": [
+          {
+            "userId": "6740b0000000000000000006",
+            "startDate": "2027-03-01",
+            "endDate": "2027-03-10",
+            "status": "pending"
+          }
+        ],
+        "agentHiredUsers": [],
+        "agentCancelledRequest": []
+      }
+    },
+    {
+      "_id": "6740a000000000000000000b",
+      "username": "amara_safari",
+      "email": "amara@wanderlust-agents.com",
+      "role": "agent",
+      "phone": "+27-21-555-0199",
+      "experienceYears": 9,
+      "languagesSpoken": [
+        "English",
+        "French",
+        "Portuguese"
+      ],
+      "specialties": [
+        "Adventure Travel",
+        "Eco Tourism",
+        "Luxury Travel"
+      ],
+      "bio": "Cape Town safari and wine-country specialist designing Big Five wildlife lodges, Garden Route drives, and coastal escapes.",
+      "price": {
+        "amount": 195,
+        "currency": "USD",
+        "description": "per day"
+      },
+      "location": {
+        "country": "South Africa",
+        "state": "Western Cape",
+        "city": "Cape Town"
+      },
+      "rating": 4.9,
+      "reviewCount": 68,
+      "availability": false,
+      "createdAt": "2026-09-17",
+      "agentReservation": {
+        "agentHireRequests": [],
+        "agentHiredUsers": [],
+        "agentCancelledRequest": [
+          {
+            "userId": "6740b0000000000000000014",
+            "startDate": "2027-03-10",
+            "endDate": "2027-03-18",
+            "cancelledAt": "2026-11-18",
+            "status": "rejected"
+          }
+        ]
+      }
+    },
+    {
+      "_id": "6740a000000000000000000c",
+      "username": "elena_nordic",
+      "email": "elena.n@wanderlust-agents.com",
+      "role": "agent",
+      "phone": "+46-8-555-0140",
+      "experienceYears": 6,
+      "languagesSpoken": [
+        "English",
+        "German",
+        "Russian"
+      ],
+      "specialties": [
+        "Eco Tourism",
+        "Adventure Travel",
+        "City Breaks"
+      ],
+      "bio": "Scandinavian travel curator specializing in Northern Lights expeditions, fjord cruises, and sustainable Nordic design hotels.",
+      "price": {
+        "amount": 175,
+        "currency": "USD",
+        "description": "per day"
+      },
+      "location": {
+        "country": "Sweden",
+        "state": "Stockholm",
+        "city": "Stockholm"
+      },
+      "rating": 4.7,
+      "reviewCount": 39,
+      "availability": true,
+      "createdAt": "2026-09-20",
+      "agentReservation": {
+        "agentHireRequests": [
+          {
+            "userId": "6740b000000000000000000c",
+            "startDate": "2027-02-20",
+            "endDate": "2027-02-27",
+            "status": "pending"
+          }
+        ],
+        "agentHiredUsers": [],
+        "agentCancelledRequest": []
+      }
+    }
+  ],
+  "hotels": [
+    {
+      "hotelId": "htl_101",
+      "id": "enc_htl_101_27539733",
+      "entityId": "27539733",
+      "city": "Paris",
+      "country": "France",
+      "name": "Hotel Le Meurice",
+      "propertyType": "Hotel",
+      "starRating": 5,
+      "reviewScore": 4.9,
+      "lowestPrice": 480,
+      "currency": "USD",
+      "description": "Palace hotel facing Tuileries Garden with Michelin-starred dining and classic Parisian elegance.",
+      "amenities": [
+        "Pool",
+        "Spa",
+        "WiFi",
+        "Restaurant",
+        "Concierge"
+      ],
+      "source": "xlsx"
+    },
+    {
+      "hotelId": "htl_102",
+      "id": "enc_htl_102_27539733",
+      "entityId": "27539733",
+      "city": "Paris",
+      "country": "France",
+      "name": "Citadines Saint-Germain-des-Pres",
+      "propertyType": "Apartment",
+      "starRating": 4,
+      "reviewScore": 4.5,
+      "lowestPrice": 210,
+      "currency": "USD",
+      "description": "Modern serviced apartments along the Seine, steps from Notre-Dame and Latin Quarter cafes.",
+      "amenities": [
+        "WiFi",
+        "Kitchenette",
+        "Gym",
+        "Laundry"
+      ],
+      "source": "xlsx"
+    },
+    {
+      "hotelId": "htl_103",
+      "id": "enc_htl_103_27544008",
+      "entityId": "27544008",
+      "city": "London",
+      "country": "United Kingdom",
+      "name": "The Savoy London",
+      "propertyType": "Hotel",
+      "starRating": 5,
+      "reviewScore": 4.9,
+      "lowestPrice": 520,
+      "currency": "USD",
+      "description": "Iconic luxury riverfront hotel on the Strand offering British afternoon tea and butler service.",
+      "amenities": [
+        "Pool",
+        "Spa",
+        "WiFi",
+        "Bar",
+        "Valet"
+      ],
+      "source": "xlsx"
+    },
+    {
+      "hotelId": "htl_104",
+      "id": "enc_htl_104_27544008",
+      "entityId": "27544008",
+      "city": "London",
+      "country": "United Kingdom",
+      "name": "Z Hotel Shoreditch",
+      "propertyType": "Hotel",
+      "starRating": 3,
+      "reviewScore": 4.2,
+      "lowestPrice": 135,
+      "currency": "USD",
+      "description": "Compact contemporary rooms in vibrant East London close to Old Street tube and street art.",
+      "amenities": [
+        "WiFi",
+        "Cafe",
+        "Air Conditioning"
+      ],
+      "source": "xlsx"
+    },
+    {
+      "hotelId": "htl_105",
+      "id": "enc_htl_105_27537542",
+      "entityId": "27537542",
+      "city": "New York",
+      "country": "United States",
+      "name": "The Plaza New York",
+      "propertyType": "Hotel",
+      "starRating": 5,
+      "reviewScore": 4.8,
+      "lowestPrice": 610,
+      "currency": "USD",
+      "description": "Landmark Fifth Avenue hotel bordering Central Park with timeless suites and world-class spa.",
+      "amenities": [
+        "Spa",
+        "WiFi",
+        "Restaurant",
+        "Fitness Center"
+      ],
+      "source": "xlsx"
+    },
+    {
+      "hotelId": "htl_106",
+      "id": "enc_htl_106_27537542",
+      "entityId": "27537542",
+      "city": "New York",
+      "country": "United States",
+      "name": "Pod Times Square",
+      "propertyType": "Hotel",
+      "starRating": 3,
+      "reviewScore": 4.3,
+      "lowestPrice": 165,
+      "currency": "USD",
+      "description": "Efficient, stylish pods in Midtown Manhattan within walking distance of Broadway theaters.",
+      "amenities": [
+        "WiFi",
+        "Rooftop Lounge",
+        "24h Front Desk"
+      ],
+      "source": "xlsx"
+    },
+    {
+      "hotelId": "htl_107",
+      "id": "enc_htl_107_27539481",
+      "entityId": "27539481",
+      "city": "Tokyo",
+      "country": "Japan",
+      "name": "Park Hyatt Tokyo",
+      "propertyType": "Hotel",
+      "starRating": 5,
+      "reviewScore": 4.9,
+      "lowestPrice": 490,
+      "currency": "USD",
+      "description": "High-rise sanctuary in Shinjuku featuring panoramic Mount Fuji views and rooftop pool.",
+      "amenities": [
+        "Pool",
+        "Spa",
+        "WiFi",
+        "Sky Bar",
+        "Gym"
+      ],
+      "source": "xlsx"
+    },
+    {
+      "hotelId": "htl_108",
+      "id": "enc_htl_108_27539481",
+      "entityId": "27539481",
+      "city": "Tokyo",
+      "country": "Japan",
+      "name": "Shinjuku Granbell Hotel",
+      "propertyType": "Hotel",
+      "starRating": 4,
+      "reviewScore": 4.4,
+      "lowestPrice": 155,
+      "currency": "USD",
+      "description": "Design-forward boutique hotel in Kabukicho with rooftop terrace and easy metro access.",
+      "amenities": [
+        "WiFi",
+        "Terrace",
+        "Restaurant"
+      ],
+      "source": "xlsx"
+    },
+    {
+      "hotelId": "htl_109",
+      "id": "enc_htl_109_27540851",
+      "entityId": "27540851",
+      "city": "Dubai",
+      "country": "UAE",
+      "name": "Atlantis The Palm",
+      "propertyType": "Resort",
+      "starRating": 5,
+      "reviewScore": 4.8,
+      "lowestPrice": 440,
+      "currency": "USD",
+      "description": "Flagship Palm Jumeirah resort with Aquaventure waterpark access, private beach, and aquarium.",
+      "amenities": [
+        "Private Beach",
+        "Waterpark",
+        "Pool",
+        "Spa",
+        "Kids Club"
+      ],
+      "source": "xlsx"
+    },
+    {
+      "hotelId": "htl_110",
+      "id": "enc_htl_110_27539604",
+      "entityId": "27539604",
+      "city": "Berlin",
+      "country": "Germany",
+      "name": "Hotel Adlon Kempinski",
+      "propertyType": "Hotel",
+      "starRating": 5,
+      "reviewScore": 4.8,
+      "lowestPrice": 340,
+      "currency": "USD",
+      "description": "Historic luxury hotel beside Brandenburg Gate combining classic grandeur with modern wellness.",
+      "amenities": [
+        "Pool",
+        "Spa",
+        "WiFi",
+        "Fine Dining"
+      ],
+      "source": "xlsx"
+    },
+    {
+      "hotelId": "htl_111",
+      "id": "enc_htl_111_27539604",
+      "entityId": "27539604",
+      "city": "Berlin",
+      "country": "Germany",
+      "name": "Circus Hostel & Hotel",
+      "propertyType": "Cabin",
+      "starRating": 3,
+      "reviewScore": 4.4,
+      "lowestPrice": 95,
+      "currency": "USD",
+      "description": "Eco-conscious boutique stay in Mitte with microbrewery, rooftop views, and bike rentals.",
+      "amenities": [
+        "WiFi",
+        "Bike Rental",
+        "Cafe",
+        "Bar"
+      ],
+      "source": "xlsx"
+    },
+    {
+      "hotelId": "htl_112",
+      "id": "enc_htl_112_27546211",
+      "entityId": "27546211",
+      "city": "Cancun",
+      "country": "Mexico",
+      "name": "Hyatt Ziva Cancun",
+      "propertyType": "Resort",
+      "starRating": 5,
+      "reviewScore": 4.8,
+      "lowestPrice": 460,
+      "currency": "USD",
+      "description": "All-inclusive beachfront resort surrounded on three sides by turquoise Caribbean waters.",
+      "amenities": [
+        "All-Inclusive",
+        "Beachfront",
+        "3 Pools",
+        "Spa"
+      ],
+      "source": "xlsx"
+    },
+    {
+      "hotelId": "htl_113",
+      "id": "enc_htl_113_27545092",
+      "entityId": "27545092",
+      "city": "Bali",
+      "country": "Indonesia",
+      "name": "Four Seasons Resort Bali at Sayan",
+      "propertyType": "Villa",
+      "starRating": 5,
+      "reviewScore": 4.9,
+      "lowestPrice": 580,
+      "currency": "USD",
+      "description": "Lush jungle river valley villas in Ubud offering holistic spa rituals and infinity pools.",
+      "amenities": [
+        "Private Pool",
+        "Spa",
+        "Yoga",
+        "WiFi",
+        "Restaurant"
+      ],
+      "source": "xlsx"
+    },
+    {
+      "hotelId": "htl_114",
+      "id": "enc_htl_114_27546118",
+      "entityId": "27546118",
+      "city": "Rome",
+      "country": "Italy",
+      "name": "Hotel Artemide Rome",
+      "propertyType": "Hotel",
+      "starRating": 4,
+      "reviewScore": 4.7,
+      "lowestPrice": 245,
+      "currency": "USD",
+      "description": "Elegant 19th-century palazzo on Via Nazionale with rooftop restaurant and complimentary minibar.",
+      "amenities": [
+        "Spa",
+        "Rooftop Dining",
+        "WiFi",
+        "Gym"
+      ],
+      "source": "xlsx"
+    },
+    {
+      "hotelId": "htl_115",
+      "id": "enc_htl_115_27542903",
+      "entityId": "27542903",
+      "city": "Istanbul",
+      "country": "Turkey",
+      "name": "Four Seasons Sultanahmet",
+      "propertyType": "Hotel",
+      "starRating": 5,
+      "reviewScore": 4.9,
+      "lowestPrice": 390,
+      "currency": "USD",
+      "description": "Neoclassical former prison transformed into an intimate luxury hotel steps from Hagia Sophia.",
+      "amenities": [
+        "Rooftop Terrace",
+        "Spa",
+        "WiFi",
+        "Restaurant"
+      ],
+      "source": "xlsx"
+    },
+    {
+      "hotelId": "htl_116",
+      "id": "enc_htl_116_27544880",
+      "entityId": "27544880",
+      "city": "Maldives",
+      "country": "Maldives",
+      "name": "Soneva Fushi",
+      "propertyType": "Villa",
+      "starRating": 5,
+      "reviewScore": 5,
+      "lowestPrice": 1250,
+      "currency": "USD",
+      "description": "Barefoot luxury island villas in Baa Atoll with private water slides and overwater observatory.",
+      "amenities": [
+        "Private Beach",
+        "Overwater Villa",
+        "Diving",
+        "Spa"
+      ],
+      "source": "xlsx"
+    },
+    {
+      "hotelId": "htl_201",
+      "id": "enc_htl_201_27536218",
+      "entityId": "27536218",
+      "city": "Lisbon",
+      "country": "Portugal",
+      "name": "Bairro Alto Hotel",
+      "propertyType": "Hotel",
+      "starRating": 5,
+      "reviewScore": 4.8,
+      "lowestPrice": 320,
+      "currency": "USD",
+      "description": "Restored 18th-century building between Chiado and Bairro Alto with a rooftop terrace over the Tagus river.",
+      "amenities": [
+        "Rooftop Terrace",
+        "WiFi",
+        "Restaurant",
+        "Bar",
+        "Gym"
+      ],
+      "source": "added"
+    },
+    {
+      "hotelId": "htl_202",
+      "id": "enc_htl_202_27536218",
+      "entityId": "27536218",
+      "city": "Lisbon",
+      "country": "Portugal",
+      "name": "Lisbon Destination Hostel",
+      "propertyType": "Hostel",
+      "starRating": 2,
+      "reviewScore": 4.6,
+      "lowestPrice": 45,
+      "currency": "USD",
+      "description": "Sunny hostel inside Rossio railway station with free breakfast and walking tours of the old town.",
+      "amenities": [
+        "WiFi",
+        "Breakfast",
+        "Shared Kitchen",
+        "Lockers"
+      ],
+      "source": "added"
+    },
+    {
+      "hotelId": "htl_203",
+      "id": "enc_htl_203_27538638",
+      "entityId": "27538638",
+      "city": "Seoul",
+      "country": "South Korea",
+      "name": "Lotte Hotel Seoul",
+      "propertyType": "Hotel",
+      "starRating": 5,
+      "reviewScore": 4.7,
+      "lowestPrice": 290,
+      "currency": "USD",
+      "description": "Landmark Myeongdong tower hotel connected to department stores, steps from Namsan and Gyeongbokgung.",
+      "amenities": [
+        "Pool",
+        "Spa",
+        "WiFi",
+        "Restaurant",
+        "Fitness Center"
+      ],
+      "source": "added"
+    },
+    {
+      "hotelId": "htl_204",
+      "id": "enc_htl_204_27538638",
+      "entityId": "27538638",
+      "city": "Seoul",
+      "country": "South Korea",
+      "name": "L7 Hongdae",
+      "propertyType": "Hotel",
+      "starRating": 4,
+      "reviewScore": 4.5,
+      "lowestPrice": 140,
+      "currency": "USD",
+      "description": "Trendy hotel in the Hongdae arts district with rooftop pool, live music and K-culture nightlife nearby.",
+      "amenities": [
+        "Rooftop Pool",
+        "WiFi",
+        "Bar",
+        "Cafe"
+      ],
+      "source": "added"
+    },
+    {
+      "hotelId": "htl_205",
+      "id": "enc_htl_205_27538374",
+      "entityId": "27538374",
+      "city": "Reykjavik",
+      "country": "Iceland",
+      "name": "The Reykjavik EDITION",
+      "propertyType": "Hotel",
+      "starRating": 5,
+      "reviewScore": 4.8,
+      "lowestPrice": 480,
+      "currency": "USD",
+      "description": "Harbourfront luxury hotel by Harpa concert hall, a perfect base for Northern Lights and glacier tours.",
+      "amenities": [
+        "Spa",
+        "WiFi",
+        "Restaurant",
+        "Bar",
+        "Tour Desk"
+      ],
+      "source": "added"
+    },
+    {
+      "hotelId": "htl_206",
+      "id": "enc_htl_206_27538374",
+      "entityId": "27538374",
+      "city": "Reykjavik",
+      "country": "Iceland",
+      "name": "Kex Hostel",
+      "propertyType": "Hostel",
+      "starRating": 2,
+      "reviewScore": 4.3,
+      "lowestPrice": 70,
+      "currency": "USD",
+      "description": "Converted biscuit factory with sea views, a buzzing gastropub and easy access to hot spring tours.",
+      "amenities": [
+        "WiFi",
+        "Bar",
+        "Restaurant",
+        "Lockers"
+      ],
+      "source": "added"
+    },
+    {
+      "hotelId": "htl_207",
+      "id": "enc_htl_207_27548283",
+      "entityId": "27548283",
+      "city": "Barcelona",
+      "country": "Spain",
+      "name": "Hotel Arts Barcelona",
+      "propertyType": "Hotel",
+      "starRating": 5,
+      "reviewScore": 4.8,
+      "lowestPrice": 410,
+      "currency": "USD",
+      "description": "Beachfront skyscraper in Port Olimpic with Mediterranean views, infinity pool and Michelin dining.",
+      "amenities": [
+        "Pool",
+        "Spa",
+        "Beachfront",
+        "WiFi",
+        "Restaurant"
+      ],
+      "source": "added"
+    },
+    {
+      "hotelId": "htl_208",
+      "id": "enc_htl_208_27548283",
+      "entityId": "27548283",
+      "city": "Barcelona",
+      "country": "Spain",
+      "name": "Casa Gracia",
+      "propertyType": "Apartment",
+      "starRating": 3,
+      "reviewScore": 4.5,
+      "lowestPrice": 110,
+      "currency": "USD",
+      "description": "Boutique stay on Passeig de Gracia near Casa Mila, with shared terrace and tapas bars around the corner.",
+      "amenities": [
+        "WiFi",
+        "Terrace",
+        "Kitchenette",
+        "Laundry"
+      ],
+      "source": "added"
+    },
+    {
+      "hotelId": "htl_209",
+      "id": "enc_htl_209_27546111",
+      "entityId": "27546111",
+      "city": "Singapore",
+      "country": "Singapore",
+      "name": "Marina Bay Sands",
+      "propertyType": "Resort",
+      "starRating": 5,
+      "reviewScore": 4.7,
+      "lowestPrice": 560,
+      "currency": "USD",
+      "description": "Iconic integrated resort with the world-famous rooftop infinity pool overlooking Gardens by the Bay.",
+      "amenities": [
+        "Infinity Pool",
+        "Spa",
+        "WiFi",
+        "Casino",
+        "Shopping Mall"
+      ],
+      "source": "added"
+    },
+    {
+      "hotelId": "htl_210",
+      "id": "enc_htl_210_27546111",
+      "entityId": "27546111",
+      "city": "Singapore",
+      "country": "Singapore",
+      "name": "Hotel G Singapore",
+      "propertyType": "Hotel",
+      "starRating": 4,
+      "reviewScore": 4.4,
+      "lowestPrice": 160,
+      "currency": "USD",
+      "description": "Stylish Bugis hotel close to hawker centres, Kampong Glam and the MRT for quick city exploring.",
+      "amenities": [
+        "WiFi",
+        "Restaurant",
+        "Gym",
+        "24h Front Desk"
+      ],
+      "source": "added"
+    },
+    {
+      "hotelId": "htl_211",
+      "id": "enc_htl_211_27542089",
+      "entityId": "27542089",
+      "city": "Kyoto",
+      "country": "Japan",
+      "name": "The Ritz-Carlton Kyoto",
+      "propertyType": "Hotel",
+      "starRating": 5,
+      "reviewScore": 4.9,
+      "lowestPrice": 720,
+      "currency": "USD",
+      "description": "Riverside luxury on the Kamogawa with traditional tea ceremony experiences and views of Higashiyama.",
+      "amenities": [
+        "Spa",
+        "Pool",
+        "WiFi",
+        "Restaurant",
+        "Tea Lounge"
+      ],
+      "source": "added"
+    },
+    {
+      "hotelId": "htl_212",
+      "id": "enc_htl_212_27542089",
+      "entityId": "27542089",
+      "city": "Kyoto",
+      "country": "Japan",
+      "name": "Gion Ryokan Karaku",
+      "propertyType": "Ryokan",
+      "starRating": 4,
+      "reviewScore": 4.7,
+      "lowestPrice": 260,
+      "currency": "USD",
+      "description": "Modern ryokan in historic Gion offering kaiseki dinners, tatami rooms and walks to Yasaka Shrine.",
+      "amenities": [
+        "Onsen",
+        "Restaurant",
+        "WiFi",
+        "Yukata"
+      ],
+      "source": "added"
+    },
+    {
+      "hotelId": "htl_213",
+      "id": "enc_htl_213_27539403",
+      "entityId": "27539403",
+      "city": "Athens",
+      "country": "Greece",
+      "name": "Hotel Grande Bretagne",
+      "propertyType": "Hotel",
+      "starRating": 5,
+      "reviewScore": 4.8,
+      "lowestPrice": 380,
+      "currency": "USD",
+      "description": "Historic grand hotel on Syntagma Square with a rooftop restaurant facing the Acropolis.",
+      "amenities": [
+        "Pool",
+        "Spa",
+        "WiFi",
+        "Rooftop Dining",
+        "Gym"
+      ],
+      "source": "added"
+    },
+    {
+      "hotelId": "htl_214",
+      "id": "enc_htl_214_27539403",
+      "entityId": "27539403",
+      "city": "Athens",
+      "country": "Greece",
+      "name": "Plaka Hotel",
+      "propertyType": "Hotel",
+      "starRating": 3,
+      "reviewScore": 4.4,
+      "lowestPrice": 115,
+      "currency": "USD",
+      "description": "Family-run hotel in the old Plaka quarter with a roof garden and easy walks to ancient ruins.",
+      "amenities": [
+        "WiFi",
+        "Roof Garden",
+        "Breakfast",
+        "Air Conditioning"
+      ],
+      "source": "added"
+    },
+    {
+      "hotelId": "htl_215",
+      "id": "enc_htl_215_27541986",
+      "entityId": "27541986",
+      "city": "Cape Town",
+      "country": "South Africa",
+      "name": "One&Only Cape Town",
+      "propertyType": "Resort",
+      "starRating": 5,
+      "reviewScore": 4.9,
+      "lowestPrice": 540,
+      "currency": "USD",
+      "description": "V&A Waterfront resort with Table Mountain views, island spa and gateway to the winelands.",
+      "amenities": [
+        "Pool",
+        "Spa",
+        "WiFi",
+        "Restaurant",
+        "Kids Club"
+      ],
+      "source": "added"
+    },
+    {
+      "hotelId": "htl_216",
+      "id": "enc_htl_216_27541986",
+      "entityId": "27541986",
+      "city": "Cape Town",
+      "country": "South Africa",
+      "name": "Atlantic Point Backpackers",
+      "propertyType": "Hostel",
+      "starRating": 2,
+      "reviewScore": 4.5,
+      "lowestPrice": 40,
+      "currency": "USD",
+      "description": "Friendly Green Point hostel near the coastline promenade, offering safari and vineyard day trips.",
+      "amenities": [
+        "WiFi",
+        "Breakfast",
+        "Bar",
+        "Tour Desk"
+      ],
+      "source": "added"
+    },
+    {
+      "hotelId": "htl_217",
+      "id": "enc_htl_217_27544937",
+      "entityId": "27544937",
+      "city": "Costa Rica",
+      "country": "Costa Rica",
+      "name": "Nayara Tented Camp",
+      "propertyType": "Eco Lodge",
+      "starRating": 5,
+      "reviewScore": 4.9,
+      "lowestPrice": 650,
+      "currency": "USD",
+      "description": "Luxury rainforest tents near Arenal Volcano with private hot-spring plunge pools and wildlife walks.",
+      "amenities": [
+        "Hot Springs",
+        "Spa",
+        "Restaurant",
+        "Yoga",
+        "Eco Tours"
+      ],
+      "source": "added"
+    },
+    {
+      "hotelId": "htl_218",
+      "id": "enc_htl_218_27544937",
+      "entityId": "27544937",
+      "city": "Costa Rica",
+      "country": "Costa Rica",
+      "name": "Selina La Fortuna",
+      "propertyType": "Hostel",
+      "starRating": 2,
+      "reviewScore": 4.3,
+      "lowestPrice": 55,
+      "currency": "USD",
+      "description": "Social eco-hostel at the foot of Arenal offering zip-lining, rainforest hikes and a co-working space.",
+      "amenities": [
+        "WiFi",
+        "Pool",
+        "Bar",
+        "Tour Desk"
+      ],
+      "source": "added"
+    },
+    {
+      "hotelId": "htl_219",
+      "id": "enc_htl_219_27536700",
+      "entityId": "27536700",
+      "city": "Karachi",
+      "country": "Pakistan",
+      "name": "Movenpick Hotel Karachi",
+      "propertyType": "Hotel",
+      "starRating": 5,
+      "reviewScore": 4.4,
+      "lowestPrice": 160,
+      "currency": "USD",
+      "description": "Business and leisure hotel near Clifton with Arabian Sea views, halal dining and outdoor pool.",
+      "amenities": [
+        "Pool",
+        "WiFi",
+        "Restaurant",
+        "Gym",
+        "Business Center"
+      ],
+      "source": "added"
+    },
+    {
+      "hotelId": "htl_220",
+      "id": "enc_htl_220_27536700",
+      "entityId": "27536700",
+      "city": "Karachi",
+      "country": "Pakistan",
+      "name": "Avari Towers Karachi",
+      "propertyType": "Hotel",
+      "starRating": 5,
+      "reviewScore": 4.3,
+      "lowestPrice": 140,
+      "currency": "USD",
+      "description": "Tall city-centre landmark offering Japanese and Pakistani restaurants and easy access to Saddar.",
+      "amenities": [
+        "Pool",
+        "WiFi",
+        "Restaurant",
+        "Spa"
+      ],
+      "source": "added"
+    },
+    {
+      "hotelId": "htl_221",
+      "id": "enc_htl_221_27538402",
+      "entityId": "27538402",
+      "city": "Lahore",
+      "country": "Pakistan",
+      "name": "Pearl Continental Lahore",
+      "propertyType": "Hotel",
+      "starRating": 5,
+      "reviewScore": 4.5,
+      "lowestPrice": 150,
+      "currency": "USD",
+      "description": "Classic luxury hotel on The Mall near Lahore Museum, the Walled City and Food Street.",
+      "amenities": [
+        "Pool",
+        "Spa",
+        "WiFi",
+        "Restaurant",
+        "Gym"
+      ],
+      "source": "added"
+    },
+    {
+      "hotelId": "htl_222",
+      "id": "enc_htl_222_27538402",
+      "entityId": "27538402",
+      "city": "Lahore",
+      "country": "Pakistan",
+      "name": "Nishat Hotel Johar Town",
+      "propertyType": "Hotel",
+      "starRating": 4,
+      "reviewScore": 4.4,
+      "lowestPrice": 95,
+      "currency": "USD",
+      "description": "Modern hotel beside Emporium Mall with rooftop dining, family suites and halal breakfast.",
+      "amenities": [
+        "WiFi",
+        "Restaurant",
+        "Gym",
+        "Breakfast"
+      ],
+      "source": "added"
+    },
+    {
+      "hotelId": "htl_223",
+      "id": "enc_htl_223_27538450",
+      "entityId": "27538450",
+      "city": "Islamabad",
+      "country": "Pakistan",
+      "name": "Serena Hotel Islamabad",
+      "propertyType": "Hotel",
+      "starRating": 5,
+      "reviewScore": 4.7,
+      "lowestPrice": 210,
+      "currency": "USD",
+      "description": "Garden hotel at the foot of the Margalla Hills with Islamic architecture and fine dining.",
+      "amenities": [
+        "Pool",
+        "Spa",
+        "WiFi",
+        "Restaurant",
+        "Garden"
+      ],
+      "source": "added"
+    },
+    {
+      "hotelId": "htl_224",
+      "id": "enc_htl_224_27538450",
+      "entityId": "27538450",
+      "city": "Islamabad",
+      "country": "Pakistan",
+      "name": "Hotel One Islamabad",
+      "propertyType": "Hotel",
+      "starRating": 3,
+      "reviewScore": 4.2,
+      "lowestPrice": 60,
+      "currency": "USD",
+      "description": "Comfortable budget hotel in Blue Area close to Faisal Mosque, Daman-e-Koh and Centaurus Mall.",
+      "amenities": [
+        "WiFi",
+        "Breakfast",
+        "Parking",
+        "24h Front Desk"
+      ],
+      "source": "added"
+    }
+  ],
+  "flights": [
+    {
+      "itineraryId": "itn_2001",
+      "token": "tok_sky_9001",
+      "fromSkyId": "JFK",
+      "toSkyId": "CDG",
+      "departDate": "2026-12-10",
+      "returnDate": "2026-12-18",
+      "tripType": "two-way",
+      "cabinClass": "economy",
+      "airline": "Air France",
+      "flightNumber": "AF 007",
+      "duration": "7h 15m",
+      "stops": 0,
+      "price": 780,
+      "currency": "USD",
+      "source": "xlsx"
+    },
+    {
+      "itineraryId": "itn_2002",
+      "token": "tok_sky_9002",
+      "fromSkyId": "LHR",
+      "toSkyId": "HND",
+      "departDate": "2027-01-15",
+      "returnDate": "2027-01-25",
+      "tripType": "two-way",
+      "cabinClass": "economy",
+      "airline": "Japan Airlines",
+      "flightNumber": "JL 044",
+      "duration": "13h 45m",
+      "stops": 0,
+      "price": 1050,
+      "currency": "USD",
+      "source": "xlsx"
+    },
+    {
+      "itineraryId": "itn_2003",
+      "token": "tok_sky_9003",
+      "fromSkyId": "MAD",
+      "toSkyId": "CUN",
+      "departDate": "2026-12-20",
+      "returnDate": "2026-12-28",
+      "tripType": "two-way",
+      "cabinClass": "business",
+      "airline": "Iberia",
+      "flightNumber": "IB 6503",
+      "duration": "10h 30m",
+      "stops": 0,
+      "price": 1890,
+      "currency": "USD",
+      "source": "xlsx"
+    },
+    {
+      "itineraryId": "itn_2004",
+      "token": "tok_sky_9004",
+      "fromSkyId": "YYZ",
+      "toSkyId": "BER",
+      "departDate": "2027-02-05",
+      "returnDate": "2027-02-12",
+      "tripType": "two-way",
+      "cabinClass": "economy",
+      "airline": "Lufthansa",
+      "flightNumber": "LH 471",
+      "duration": "9h 20m",
+      "stops": 1,
+      "price": 640,
+      "currency": "USD",
+      "source": "xlsx"
+    },
+    {
+      "itineraryId": "itn_2005",
+      "token": "tok_sky_9005",
+      "fromSkyId": "KHI",
+      "toSkyId": "IST",
+      "departDate": "2026-12-05",
+      "returnDate": "2026-12-12",
+      "tripType": "two-way",
+      "cabinClass": "economy",
+      "airline": "Turkish Airlines",
+      "flightNumber": "TK 709",
+      "duration": "5h 40m",
+      "stops": 0,
+      "price": 520,
+      "currency": "USD",
+      "source": "xlsx"
+    },
+    {
+      "itineraryId": "itn_2006",
+      "token": "tok_sky_9006",
+      "fromSkyId": "SYD",
+      "toSkyId": "DPS",
+      "departDate": "2027-03-01",
+      "returnDate": "2027-03-10",
+      "tripType": "two-way",
+      "cabinClass": "economy",
+      "airline": "Qantas",
+      "flightNumber": "QF 043",
+      "duration": "6h 15m",
+      "stops": 0,
+      "price": 490,
+      "currency": "USD",
+      "source": "xlsx"
+    },
+    {
+      "itineraryId": "itn_2007",
+      "token": "tok_sky_9007",
+      "fromSkyId": "ORD",
+      "toSkyId": "FCO",
+      "departDate": "2027-04-10",
+      "returnDate": "2027-04-19",
+      "tripType": "two-way",
+      "cabinClass": "premium_economy",
+      "airline": "ITA Airways",
+      "flightNumber": "AZ 629",
+      "duration": "9h 10m",
+      "stops": 0,
+      "price": 1120,
+      "currency": "USD",
+      "source": "xlsx"
+    },
+    {
+      "itineraryId": "itn_2008",
+      "token": "tok_sky_9008",
+      "fromSkyId": "GRU",
+      "toSkyId": "LIS",
+      "departDate": "2027-01-08",
+      "returnDate": "2027-01-15",
+      "tripType": "two-way",
+      "cabinClass": "economy",
+      "airline": "TAP Air Portugal",
+      "flightNumber": "TP 088",
+      "duration": "9h 50m",
+      "stops": 0,
+      "price": 710,
+      "currency": "USD",
+      "source": "xlsx"
+    },
+    {
+      "itineraryId": "itn_2009",
+      "token": "tok_sky_9009",
+      "fromSkyId": "CDG",
+      "toSkyId": "MLE",
+      "departDate": "2027-02-14",
+      "returnDate": "2027-02-21",
+      "tripType": "two-way",
+      "cabinClass": "business",
+      "airline": "Qatar Airways",
+      "flightNumber": "QR 040",
+      "duration": "12h 35m",
+      "stops": 1,
+      "price": 2450,
+      "currency": "USD",
+      "source": "xlsx"
+    },
+    {
+      "itineraryId": "itn_2010",
+      "token": "tok_sky_9010",
+      "fromSkyId": "LAX",
+      "toSkyId": "ICN",
+      "departDate": "2027-03-18",
+      "returnDate": "2027-03-27",
+      "tripType": "two-way",
+      "cabinClass": "economy",
+      "airline": "Korean Air",
+      "flightNumber": "KE 018",
+      "duration": "13h 10m",
+      "stops": 0,
+      "price": 920,
+      "currency": "USD",
+      "source": "xlsx"
+    },
+    {
+      "itineraryId": "itn_2011",
+      "token": "tok_sky_9011",
+      "fromSkyId": "CAI",
+      "toSkyId": "DXB",
+      "departDate": "2026-12-26",
+      "returnDate": "2027-01-02",
+      "tripType": "two-way",
+      "cabinClass": "economy",
+      "airline": "Emirates",
+      "flightNumber": "EK 928",
+      "duration": "3h 35m",
+      "stops": 0,
+      "price": 410,
+      "currency": "USD",
+      "source": "xlsx"
+    },
+    {
+      "itineraryId": "itn_2012",
+      "token": "tok_sky_9012",
+      "fromSkyId": "MAN",
+      "toSkyId": "KEF",
+      "departDate": "2027-02-20",
+      "returnDate": null,
+      "tripType": "one-way",
+      "cabinClass": "economy",
+      "airline": "Icelandair",
+      "flightNumber": "FI 441",
+      "duration": "2h 55m",
+      "stops": 0,
+      "price": 210,
+      "currency": "USD",
+      "source": "xlsx"
+    },
+    {
+      "itineraryId": "itn_2013",
+      "token": "tok_sky_9013",
+      "fromSkyId": "MXP",
+      "toSkyId": "BCN",
+      "departDate": "2027-05-02",
+      "returnDate": null,
+      "tripType": "one-way",
+      "cabinClass": "economy",
+      "airline": "Vueling",
+      "flightNumber": "VY 6331",
+      "duration": "1h 40m",
+      "stops": 0,
+      "price": 95,
+      "currency": "USD",
+      "source": "xlsx"
+    },
+    {
+      "itineraryId": "itn_2014",
+      "token": "tok_sky_9014",
+      "fromSkyId": "BOS",
+      "toSkyId": "JFK",
+      "departDate": "2026-12-15",
+      "returnDate": "2026-12-20",
+      "tripType": "two-way",
+      "cabinClass": "economy",
+      "airline": "Delta Air Lines",
+      "flightNumber": "DL 5721",
+      "duration": "1h 18m",
+      "stops": 0,
+      "price": 185,
+      "currency": "USD",
+      "source": "xlsx"
+    },
+    {
+      "itineraryId": "itn_2015",
+      "token": "tok_sky_9015",
+      "fromSkyId": "LHE",
+      "toSkyId": "LHR",
+      "departDate": "2027-04-01",
+      "returnDate": "2027-04-11",
+      "tripType": "two-way",
+      "cabinClass": "economy",
+      "airline": "Pakistan International Airlines",
+      "flightNumber": "PK 757",
+      "duration": "8h 45m",
+      "stops": 0,
+      "price": 890,
+      "currency": "USD",
+      "source": "added"
+    },
+    {
+      "itineraryId": "itn_2016",
+      "token": "tok_sky_9016",
+      "fromSkyId": "ARN",
+      "toSkyId": "SJO",
+      "departDate": "2027-01-22",
+      "returnDate": "2027-02-02",
+      "tripType": "two-way",
+      "cabinClass": "economy",
+      "airline": "Iberia",
+      "flightNumber": "IB 6313",
+      "duration": "16h 20m",
+      "stops": 1,
+      "price": 1240,
+      "currency": "USD",
+      "source": "added"
+    },
+    {
+      "itineraryId": "itn_2017",
+      "token": "tok_sky_9017",
+      "fromSkyId": "MEX",
+      "toSkyId": "KIX",
+      "departDate": "2027-03-25",
+      "returnDate": "2027-04-04",
+      "tripType": "two-way",
+      "cabinClass": "economy",
+      "airline": "ANA",
+      "flightNumber": "NH 179",
+      "duration": "15h 30m",
+      "stops": 1,
+      "price": 1380,
+      "currency": "USD",
+      "source": "added"
+    },
+    {
+      "itineraryId": "itn_2018",
+      "token": "tok_sky_9018",
+      "fromSkyId": "YVR",
+      "toSkyId": "SIN",
+      "departDate": "2027-02-01",
+      "returnDate": "2027-02-08",
+      "tripType": "two-way",
+      "cabinClass": "economy",
+      "airline": "Singapore Airlines",
+      "flightNumber": "SQ 33",
+      "duration": "15h 55m",
+      "stops": 0,
+      "price": 1150,
+      "currency": "USD",
+      "source": "added"
+    },
+    {
+      "itineraryId": "itn_2019",
+      "token": "tok_sky_9019",
+      "fromSkyId": "WAW",
+      "toSkyId": "ATH",
+      "departDate": "2027-05-12",
+      "returnDate": "2027-05-19",
+      "tripType": "two-way",
+      "cabinClass": "economy",
+      "airline": "Aegean Airlines",
+      "flightNumber": "A3 891",
+      "duration": "2h 50m",
+      "stops": 0,
+      "price": 260,
+      "currency": "USD",
+      "source": "added"
+    },
+    {
+      "itineraryId": "itn_2020",
+      "token": "tok_sky_9020",
+      "fromSkyId": "LOS",
+      "toSkyId": "CPT",
+      "departDate": "2027-03-10",
+      "returnDate": "2027-03-18",
+      "tripType": "two-way",
+      "cabinClass": "economy",
+      "airline": "South African Airways",
+      "flightNumber": "SA 61",
+      "duration": "6h 10m",
+      "stops": 0,
+      "price": 640,
+      "currency": "USD",
+      "source": "added"
+    },
+    {
+      "itineraryId": "itn_2021",
+      "token": "tok_sky_9021",
+      "fromSkyId": "KHI",
+      "toSkyId": "DXB",
+      "departDate": "2026-12-20",
+      "returnDate": "2026-12-27",
+      "tripType": "two-way",
+      "cabinClass": "economy",
+      "airline": "Emirates",
+      "flightNumber": "EK 601",
+      "duration": "2h 10m",
+      "stops": 0,
+      "price": 330,
+      "currency": "USD",
+      "source": "added"
+    },
+    {
+      "itineraryId": "itn_2022",
+      "token": "tok_sky_9022",
+      "fromSkyId": "ISB",
+      "toSkyId": "JED",
+      "departDate": "2027-01-10",
+      "returnDate": "2027-01-20",
+      "tripType": "two-way",
+      "cabinClass": "economy",
+      "airline": "Saudia",
+      "flightNumber": "SV 727",
+      "duration": "4h 40m",
+      "stops": 0,
+      "price": 470,
+      "currency": "USD",
+      "source": "added"
+    }
+  ],
+  "airports": [
+    {
+      "skyId": "JFK",
+      "city": "New York",
+      "country": "United States",
+      "name": "John F. Kennedy International",
+      "lat": 40.64,
+      "lon": -73.78
+    },
+    {
+      "skyId": "CDG",
+      "city": "Paris",
+      "country": "France",
+      "name": "Paris Charles de Gaulle",
+      "lat": 49.01,
+      "lon": 2.55
+    },
+    {
+      "skyId": "LHR",
+      "city": "London",
+      "country": "United Kingdom",
+      "name": "London Heathrow",
+      "lat": 51.47,
+      "lon": -0.45
+    },
+    {
+      "skyId": "HND",
+      "city": "Tokyo",
+      "country": "Japan",
+      "name": "Tokyo Haneda",
+      "lat": 35.55,
+      "lon": 139.78
+    },
+    {
+      "skyId": "MAD",
+      "city": "Madrid",
+      "country": "Spain",
+      "name": "Adolfo Suarez Madrid-Barajas",
+      "lat": 40.49,
+      "lon": -3.57
+    },
+    {
+      "skyId": "CUN",
+      "city": "Cancun",
+      "country": "Mexico",
+      "name": "Cancun International",
+      "lat": 21.04,
+      "lon": -86.87
+    },
+    {
+      "skyId": "YYZ",
+      "city": "Toronto",
+      "country": "Canada",
+      "name": "Toronto Pearson International",
+      "lat": 43.68,
+      "lon": -79.63
+    },
+    {
+      "skyId": "BER",
+      "city": "Berlin",
+      "country": "Germany",
+      "name": "Berlin Brandenburg",
+      "lat": 52.36,
+      "lon": 13.5
+    },
+    {
+      "skyId": "KHI",
+      "city": "Karachi",
+      "country": "Pakistan",
+      "name": "Jinnah International",
+      "lat": 24.9,
+      "lon": 67.16
+    },
+    {
+      "skyId": "IST",
+      "city": "Istanbul",
+      "country": "Turkey",
+      "name": "Istanbul Airport",
+      "lat": 41.26,
+      "lon": 28.74
+    },
+    {
+      "skyId": "SYD",
+      "city": "Sydney",
+      "country": "Australia",
+      "name": "Sydney Kingsford Smith",
+      "lat": -33.94,
+      "lon": 151.18
+    },
+    {
+      "skyId": "DPS",
+      "city": "Bali",
+      "country": "Indonesia",
+      "name": "Ngurah Rai International",
+      "lat": -8.75,
+      "lon": 115.17
+    },
+    {
+      "skyId": "ORD",
+      "city": "Chicago",
+      "country": "United States",
+      "name": "Chicago O'Hare International",
+      "lat": 41.98,
+      "lon": -87.9
+    },
+    {
+      "skyId": "FCO",
+      "city": "Rome",
+      "country": "Italy",
+      "name": "Rome Fiumicino",
+      "lat": 41.8,
+      "lon": 12.25
+    },
+    {
+      "skyId": "GRU",
+      "city": "Sao Paulo",
+      "country": "Brazil",
+      "name": "Sao Paulo Guarulhos",
+      "lat": -23.43,
+      "lon": -46.47
+    },
+    {
+      "skyId": "LIS",
+      "city": "Lisbon",
+      "country": "Portugal",
+      "name": "Lisbon Humberto Delgado",
+      "lat": 38.77,
+      "lon": -9.13
+    },
+    {
+      "skyId": "MLE",
+      "city": "Maldives",
+      "country": "Maldives",
+      "name": "Velana International",
+      "lat": 4.19,
+      "lon": 73.53
+    },
+    {
+      "skyId": "LAX",
+      "city": "Los Angeles",
+      "country": "United States",
+      "name": "Los Angeles International",
+      "lat": 33.94,
+      "lon": -118.41
+    },
+    {
+      "skyId": "ICN",
+      "city": "Seoul",
+      "country": "South Korea",
+      "name": "Incheon International",
+      "lat": 37.46,
+      "lon": 126.44
+    },
+    {
+      "skyId": "CAI",
+      "city": "Cairo",
+      "country": "Egypt",
+      "name": "Cairo International",
+      "lat": 30.12,
+      "lon": 31.41
+    },
+    {
+      "skyId": "DXB",
+      "city": "Dubai",
+      "country": "UAE",
+      "name": "Dubai International",
+      "lat": 25.25,
+      "lon": 55.36
+    },
+    {
+      "skyId": "MAN",
+      "city": "Manchester",
+      "country": "United Kingdom",
+      "name": "Manchester Airport",
+      "lat": 53.35,
+      "lon": -2.27
+    },
+    {
+      "skyId": "KEF",
+      "city": "Reykjavik",
+      "country": "Iceland",
+      "name": "Keflavik International",
+      "lat": 63.99,
+      "lon": -22.62
+    },
+    {
+      "skyId": "MXP",
+      "city": "Milan",
+      "country": "Italy",
+      "name": "Milan Malpensa",
+      "lat": 45.63,
+      "lon": 8.72
+    },
+    {
+      "skyId": "BCN",
+      "city": "Barcelona",
+      "country": "Spain",
+      "name": "Barcelona El Prat",
+      "lat": 41.3,
+      "lon": 2.08
+    },
+    {
+      "skyId": "BOS",
+      "city": "Boston",
+      "country": "United States",
+      "name": "Boston Logan International",
+      "lat": 42.36,
+      "lon": -71.01
+    },
+    {
+      "skyId": "LHE",
+      "city": "Lahore",
+      "country": "Pakistan",
+      "name": "Allama Iqbal International",
+      "lat": 31.52,
+      "lon": 74.4
+    },
+    {
+      "skyId": "ISB",
+      "city": "Islamabad",
+      "country": "Pakistan",
+      "name": "Islamabad International",
+      "lat": 33.55,
+      "lon": 72.83
+    },
+    {
+      "skyId": "SIN",
+      "city": "Singapore",
+      "country": "Singapore",
+      "name": "Singapore Changi",
+      "lat": 1.36,
+      "lon": 103.99
+    },
+    {
+      "skyId": "KIX",
+      "city": "Kyoto",
+      "country": "Japan",
+      "name": "Kansai International (Osaka/Kyoto)",
+      "lat": 34.43,
+      "lon": 135.24
+    },
+    {
+      "skyId": "SJO",
+      "city": "Costa Rica",
+      "country": "Costa Rica",
+      "name": "Juan Santamaria International",
+      "lat": 9.99,
+      "lon": -84.2
+    },
+    {
+      "skyId": "ARN",
+      "city": "Stockholm",
+      "country": "Sweden",
+      "name": "Stockholm Arlanda",
+      "lat": 59.65,
+      "lon": 17.92
+    },
+    {
+      "skyId": "MEX",
+      "city": "Mexico City",
+      "country": "Mexico",
+      "name": "Mexico City International",
+      "lat": 19.44,
+      "lon": -99.07
+    },
+    {
+      "skyId": "YVR",
+      "city": "Vancouver",
+      "country": "Canada",
+      "name": "Vancouver International",
+      "lat": 49.19,
+      "lon": -123.18
+    },
+    {
+      "skyId": "ATH",
+      "city": "Athens",
+      "country": "Greece",
+      "name": "Athens International",
+      "lat": 37.94,
+      "lon": 23.94
+    },
+    {
+      "skyId": "WAW",
+      "city": "Warsaw",
+      "country": "Poland",
+      "name": "Warsaw Chopin",
+      "lat": 52.17,
+      "lon": 20.97
+    },
+    {
+      "skyId": "CPT",
+      "city": "Cape Town",
+      "country": "South Africa",
+      "name": "Cape Town International",
+      "lat": -33.97,
+      "lon": 18.6
+    },
+    {
+      "skyId": "LOS",
+      "city": "Lagos",
+      "country": "Nigeria",
+      "name": "Murtala Muhammed International",
+      "lat": 6.58,
+      "lon": 3.32
+    },
+    {
+      "skyId": "JED",
+      "city": "Jeddah",
+      "country": "Saudi Arabia",
+      "name": "King Abdulaziz International",
+      "lat": 21.68,
+      "lon": 39.16
+    },
+    {
+      "skyId": "DOH",
+      "city": "Doha",
+      "country": "Qatar",
+      "name": "Hamad International",
+      "lat": 25.27,
+      "lon": 51.61
+    }
+  ]
+}

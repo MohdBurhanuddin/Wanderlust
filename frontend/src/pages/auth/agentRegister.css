@@ -1,0 +1,367 @@
+/* Main container */
+.registration-container {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+/* Header */
+.registration-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.registration-header h1 {
+  font-size: 28px;
+  font-weight: bold;
+  color: #4169e1; /* royal-500 */
+  margin-bottom: 8px;
+}
+
+.registration-header p {
+  color: #4b5563; /* gray-600 */
+}
+
+/* Card */
+.registration-card {
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+
+/* Form content */
+.form-content {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* Profile image */
+.profile-image-container {
+  display: flex;
+  justify-content: center;
+  position: relative;
+  margin-bottom: 10px;
+}
+
+.profile-image {
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  background-color: #f3f4f6; /* gray-100 */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  border: 2px solid #a5f3fc; /* cyan-200 */
+}
+
+.camera-icon {
+  width: 32px;
+  height: 32px;
+  color: #9ca3af; /* gray-400 */
+}
+
+.preview-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.upload-button {
+  position: absolute;
+  bottom: -8px;
+  right: -8px;
+  background-color: #4169e1; /* royal-500 */
+  color: white;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.upload-button:hover {
+  background-color: #2f52c9; /* cyan-700 */
+}
+
+.upload-icon {
+  width: 16px;
+  height: 16px;
+}
+
+.hidden-input {
+  display: none;
+}
+
+/* Form sections */
+.form-section {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.section-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #4169e1; /* royal-500 */
+  padding-bottom: 8px;
+  border-bottom: 1px solid #e5e7eb; /* gray-200 */
+}
+
+.form-fields {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+/* Input styles */
+label {
+  font-size: 14px;
+  font-weight: 500;
+  color: #374151; /* gray-700 */
+}
+
+.input-container {
+  position: relative;
+}
+
+.input-icon {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 16px;
+  height: 16px;
+  color: #6b7280; /* gray-500 */
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 10px 12px 10px 40px;
+  border: 1px solid #d1d5db; /* gray-300 */
+  border-radius: 6px;
+  font-size: 14px;
+  transition: border-color 0.2s;
+}
+
+textarea {
+  min-height: 100px;
+  padding-left: 12px;
+}
+
+input:focus,
+textarea:focus {
+  outline: none;
+  border-color: #4169e1; /* royal-500 */
+}
+
+.input-error,
+.textarea-error {
+  border-color: #ef4444 !important; /* red-500 */
+}
+
+.error-message {
+  color: #ef4444; /* red-500 */
+  font-size: 12px;
+  margin-top: 4px;
+}
+
+.char-count {
+  font-size: 12px;
+  color: #6b7280; /* gray-500 */
+  margin-top: 4px;
+}
+
+/* Tags */
+.tags-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.tag {
+  padding: 6px 12px;
+  border-radius: 4px;
+  font-size: 13px;
+  cursor: pointer;
+  background-color: #f3f4f6; /* gray-100 */
+  border: 1px solid #d1d5db; /* gray-300 */
+  transition: all 0.2s;
+}
+
+.tag:hover {
+  background-color: #e5e7eb; /* gray-200 */
+}
+
+.tag-selected {
+  background-color: #4169e1; /* royal-500 */
+  color: white;
+  border-color: #4169e1; /* royal-500 */
+}
+
+.tag-selected:hover {
+  background-color: #2f52c9; /* cyan-700 */
+}
+
+/* Submit error */
+.submit-error {
+  padding: 12px;
+  background-color: #fee2e2; /* red-100 */
+  border: 1px solid #fecaca; /* red-200 */
+  border-radius: 6px;
+  color: #b91c1c; /* red-700 */
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.error-icon {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+}
+
+/* Form footer */
+.form-footer {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  border-top: 1px solid #e5e7eb; /* gray-200 */
+}
+
+.submit-button {
+  width: 100%;
+  padding: 12px;
+  background-color: #4169e1; /* royal-500 */
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+}
+
+.submit-button:hover {
+  background-color: #2f52c9; /* cyan-700 */
+}
+
+.submit-button:disabled {
+  background-color: #9ca3af; /* gray-400 */
+  cursor: not-allowed;
+}
+
+/* Spinner */
+.spinner {
+  width: 16px;
+  height: 16px;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  border-radius: 50%;
+  border-top-color: white;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Login link */
+.login-link {
+  text-align: center;
+  font-size: 14px;
+  color: #4b5563; /* gray-600 */
+}
+
+.login-link a {
+  color: #4169e1; /* royal-500 */
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.login-link a:hover {
+  text-decoration: underline;
+}
+
+/* Success message */
+.success-message {
+  max-width: 500px;
+  margin: 48px auto;
+  padding: 24px;
+  background-color: #ecfdf5; /* green-50 */
+  border: 1px solid #a7f3d0; /* green-200 */
+  border-radius: 8px;
+  text-align: center;
+}
+
+.success-icon {
+  width: 64px;
+  height: 64px;
+  color: #10b981; /* green-500 */
+  margin: 0 auto 16px;
+}
+
+.success-message h2 {
+  font-size: 24px;
+  font-weight: bold;
+  color: #047857; /* green-700 */
+  margin-bottom: 8px;
+}
+
+.success-message p {
+  color: #059669; /* green-600 */
+  margin-bottom: 16px;
+}
+
+.redirecting {
+  animation: pulse 1.5s infinite;
+}
+
+.redirecting span {
+  font-size: 14px;
+  color: #6b7280; /* gray-500 */
+}
+
+@keyframes pulse {
+  0% {
+    opacity: 0.6;
+  }
+  50% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0.6;
+  }
+}
+
+/* Responsive */
+@media (max-width: 640px) {
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "wanderlust",
+  "private": true,
+  "description": "WanderLust - runs backend (port 8800) and frontend (port 3000) together",
+  "scripts": {
+    "setup": "npm install && npm install --prefix backend && npm install --prefix frontend && node -e \"require('fs').existsSync('backend/.env')||require('fs').copyFileSync('backend/.env.example','backend/.env')\" && npm run seed",
+    "seed": "npm run seed --prefix backend",
+    "dev": "concurrently -k -n backend,frontend -c blue,cyan \"npm start --prefix backend\" \"cross-env BROWSER=none npm start --prefix frontend\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0",
+    "cross-env": "^7.0.3"
+  }
+}
